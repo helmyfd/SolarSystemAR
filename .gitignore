@@ -42,3 +42,4 @@ Thumbs.db
 # ===== Crash reports =====
 sysinfo.txt
 crashlytics-build.properties
+Packages/*.tgz

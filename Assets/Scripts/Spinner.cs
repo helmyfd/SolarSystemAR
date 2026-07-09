@@ -1,7 +1,12 @@
+// Spinner.cs
+// Memutar gambar loading di splash screen.
+// Pasang di Image spinner.
+
 using UnityEngine;
 
 public class Spinner : MonoBehaviour
 {
+    [Tooltip("Kecepatan putar (derajat per detik)")]
     public float speed = 200f;
 
     void Update()
