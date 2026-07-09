@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19837b49c6706c449bbdf4f6515512c5, type: 3}
+  m_Name: Data_Saturn
+  m_EditorClassIdentifier: 
+  planetName: Saturn
+  subtitle: Planet ke-6 - Bercincin
+  markerId: SATURN-06
+  diameter: 116.460 km
+  distance: 1,43 miliar km
+  gravity: 10,4 m/s2
+  temperature: "~-138\xB0C"
+  dayLength: 10,7 jam
+  orbitPeriod: 29 tahun
+  moons: 146
+  type: Gas raksasa
+  atmosphere: Hidrogen + helium
+  overview: 'Terkenal dengan sistem cincin es dan batuan paling megah. Raksasa gas
+    dengan kepadatan lebih rendah dari air.
+
+'
+  facts:
+  - Cincinnya lebar sekitar 280.000 km tapi tebal hanya sekitar 10 meter.
+  - Bulan Titan lebih besar dari planet Merkurius.
+  - Memiliki jumlah bulan terbanyak di tata surya.
+  modelPrefab: {fileID: 843709743201106854, guid: 6c02fcdbee50a6647bb8997ba50af0cd, type: 3}
+  thumbnail: {fileID: 21300000, guid: 75be401e515440143b1bf20348005f89, type: 3}
+  markerImage: {fileID: 21300000, guid: 4f10b91db70fbba419d3ef31a5b35cce, type: 3}

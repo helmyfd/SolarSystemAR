@@ -32,5 +32,5 @@ MonoBehaviour:
   - Satu-satunya planet yang tidak dinamai dari dewa Romawi atau Yunani.
   - Medan magnetnya menciptakan aurora dan menahan angin surya.
   modelPrefab: {fileID: 7954955961900387480, guid: 0b17ab1ee5e7f6d4ebf380639aedfd0d, type: 3}
-  thumbnail: {fileID: 0}
+  thumbnail: {fileID: 21300000, guid: 0fb27c4a1c58bcb4097288246d9a66da, type: 3}
   markerImage: {fileID: 21300000, guid: d48d53351f9e1ed45a4a139eb43e16e9, type: 3}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19837b49c6706c449bbdf4f6515512c5, type: 3}
+  m_Name: Data_Neptune
+  m_EditorClassIdentifier: 
+  planetName: Neptune
+  subtitle: Planet ke-8 - Terjauh
+  markerId: NEPTUNE-08
+  diameter: 49.244 km
+  distance: 4,50 miliar km
+  gravity: 11,2 m/s2
+  temperature: "~-201\xB0C"
+  dayLength: 16,1 jam
+  orbitPeriod: 165 tahun
+  moons: 16
+  type: Raksasa es
+  atmosphere: Hidrogen, helium, metana
+  overview: Planet terjauh dari Matahari, raksasa es biru gelap dengan angin tercepat
+    di seluruh tata surya. Ditemukan bukan lewat teleskop, melainkan lewat perhitungan
+    matematika.
+  facts:
+  - Angin di atmosfernya mencapai 2.100 km/jam.
+  - Ditemukan lewat prediksi matematis pada tahun 1846.
+  - Butuh 165 tahun untuk sekali mengelilingi Matahari.
+  modelPrefab: {fileID: 6437956076298809615, guid: 2c147b3798f84d847a69e37f491fd9f1, type: 3}
+  thumbnail: {fileID: 21300000, guid: 42954cffd7820e2479a7b7d0df26dd83, type: 3}
+  markerImage: {fileID: 21300000, guid: 3e2a5f5ca45d4054fb0684cce4f086a5, type: 3}

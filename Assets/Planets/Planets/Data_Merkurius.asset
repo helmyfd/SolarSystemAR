@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19837b49c6706c449bbdf4f6515512c5, type: 3}
+  m_Name: Data_Merkurius
+  m_EditorClassIdentifier: 
+  planetName: Mercury
+  subtitle: Planet ke-1 - Terdekat dengan Matahari
+  markerId: MERCURY-01
+  diameter: 4.879 km
+  distance: 57,9 juta km
+  gravity: 3,7 m/s2
+  temperature: "-173\xB0C s/d 427\xB0C"
+  dayLength: 59 hari Bumi
+  orbitPeriod: 88 hari
+  moons: 0
+  type: Terestrial
+  atmosphere: Sangat tipis (eksosfer)
+  overview: Planet terkecil dan terdekat dengan Matahari. Permukaannya penuh kawah
+    mirip Bulan karena tidak memiliki atmosfer berarti untuk menahan hantaman meteor
+    maupun panas.
+  facts:
+  - Sehari penuh setara 176 hari Bumi.
+  - Tidak memiliki bulan sama sekali.
+  - Perbedaan suhu siang dan malam paling ekstrem di tata surya.
+  modelPrefab: {fileID: 3664597951771665221, guid: 9aa71addda6c1ab4696cf758b2c89d1b, type: 3}
+  thumbnail: {fileID: 21300000, guid: 7c9fdc046b911c842b0385d928fce97c, type: 3}
+  markerImage: {fileID: 21300000, guid: 3f00f6853c9bae349b041f94496d338b, type: 3}
