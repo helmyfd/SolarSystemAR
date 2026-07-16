@@ -39,8 +39,8 @@ public class ARPlanetController : MonoBehaviour
             // Simpan planet aktif supaya halaman Info bisa membacanya
             PlanetState.Current = planet;
 
-            if (autoOpenAR && ScreenManager.Instance != null)
-                ScreenManager.Instance.GoAR();
+            if (autoOpenAR && UIManager.Instance != null)
+                UIManager.Instance.GoAR();
         }
     }
 }

@@ -4,5 +4,8 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/UAS_SolarSystem.unity
+    guid: ab7339a03b2e16d4ab3b7dfbbe1d28b7
   m_configObjects: {}

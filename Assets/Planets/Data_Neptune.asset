@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Data_Neptune
   m_EditorClassIdentifier: 
   planetName: Neptune
-  subtitle: Planet ke-8 - Terjauh
+  subtitle: Planet ke-8 - Terjauh dari Matahari
   markerId: NEPTUNE-08
   diameter: 49.244 km
   distance: 4,50 miliar km
@@ -32,5 +32,5 @@ MonoBehaviour:
   - Ditemukan lewat prediksi matematis pada tahun 1846.
   - Butuh 165 tahun untuk sekali mengelilingi Matahari.
   modelPrefab: {fileID: 6437956076298809615, guid: 2c147b3798f84d847a69e37f491fd9f1, type: 3}
-  thumbnail: {fileID: 21300000, guid: 42954cffd7820e2479a7b7d0df26dd83, type: 3}
-  markerImage: {fileID: 21300000, guid: 3e2a5f5ca45d4054fb0684cce4f086a5, type: 3}
+  thumbnail: {fileID: 21300000, guid: d197c9ab0fb22684c90194c930b53502, type: 3}
+  markerImage: {fileID: 21300000, guid: ac6ababbea3563d478ad2a8d754d72c6, type: 3}

@@ -32,5 +32,5 @@ MonoBehaviour:
   - Tidak memiliki bulan sama sekali.
   - Perbedaan suhu siang dan malam paling ekstrem di tata surya.
   modelPrefab: {fileID: 3664597951771665221, guid: 9aa71addda6c1ab4696cf758b2c89d1b, type: 3}
-  thumbnail: {fileID: 21300000, guid: 7c9fdc046b911c842b0385d928fce97c, type: 3}
+  thumbnail: {fileID: 21300000, guid: 8c1611387f2e3984d9956cf46ba70154, type: 3}
   markerImage: {fileID: 21300000, guid: 3f00f6853c9bae349b041f94496d338b, type: 3}
